@@ -34,7 +34,7 @@
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "API Key invalid" }`
-  ```
+  
 
 **Send**
 ----
