@@ -34,18 +34,6 @@
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "API Key invalid" }`
-
-* **Sample Call:**
-
-  ```javascript
-    $.ajax({
-      url: "/users/account/123456",
-      dataType: "json",
-      type : "GET",
-      success : function(r) {
-        console.log(r);
-      }
-    });
   ```
 
 **Send**
