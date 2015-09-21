@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /api/:apikey/account
+  /api/account/:apikey/
 
 * **Method:**
 
@@ -43,7 +43,7 @@
 
   ```javascript
     $.ajax({
-      url: "/users/123456/account",
+      url: "/users/account/123456",
       dataType: "json",
       type : "GET",
       success : function(r) {
@@ -51,3 +51,48 @@
       }
     });
   ```
+
+**Send**
+----
+  Send coins to another address.
+
+* **URL**
+
+  /api/send/:apikey/:recipient/:amount/
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   `apikey=[integer]`
+   `recipient=[alphanumeric]`
+   `amount=[integer]`
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+`
+{
+  "txid": "60a00a781821ce4bb86b7a95f668a7025bb8bf8fb661a64916f98e6cdae25518"
+}
+`
+ 
+* **Error Response:**
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "API Key invalid" }`
+
+ * **Code:** 001 Balance <br />
+    **Content:** `{ error : "There is not enough confirmed funds to process this transaction" }`
+
+ * **Code:** 002 Format <br />
+    **Content:** `{ error : "Recipient address is invalid" }`
