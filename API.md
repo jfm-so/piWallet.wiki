@@ -68,10 +68,6 @@
    `recipient=[alphanumeric]`
    `amount=[integer]`
 
-* **Data Params**
-
-  None
-
 * **Success Response:**
 
   * **Code:** 200 <br />
