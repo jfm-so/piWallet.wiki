@@ -1,10 +1,10 @@
-**Balance**
+**Account**
 ----
-  Returns json data for user's account balance.
+  Returns json data for user's account.
 
 * **URL**
 
-  /api/:apikey/balance
+  /api/:apikey/account
 
 * **Method:**
 
@@ -23,7 +23,16 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ id : 12, balance : "1.97" }`
+    **Content:** 
+`
+{
+  "id": "12",
+  "username": "admin",
+  "balance": "1.72",
+  "address": "1EpoYVs32ojtgENUsDr3fwGm8QLch8ux1b,19LVjxnZTJNepgCWPTHKeCAigvgLKA7eSr, 192dCEsvSZrnamd8VDiRKT7WLVCQX8BiBn",
+  "supportpin": "16672"
+}
+`
  
 * **Error Response:**
 
@@ -34,7 +43,7 @@
 
   ```javascript
     $.ajax({
-      url: "/users/123456/balance",
+      url: "/users/123456/account",
       dataType: "json",
       type : "GET",
       success : function(r) {
