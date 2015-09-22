@@ -25,8 +25,10 @@
   "id": "12",
   "username": "admin",
   "balance": "1.72",
-  "address": "1EpoYVs32ojtgENUsDr3fwGm8QLch8ux1b,19LVjxnZTJNepgCWPTHKeCAigvgLKA7eSr, 192dCEsvSZrnamd8VDiRKT7WLVCQX8BiBn",
+  "addresses": "1EpoYVs32ojtgENUsDr3fwGm8QLch8ux1b,19LVjxnZTJNepgCWPTHKeCAigvgLKA7eSr, 192dCEsvSZrnamd8VDiRKT7WLVCQX8BiBn",
   "supportpin": "16672"
+  "twofactor_enabled": "1"
+  "admin": "1"
 }
 `
  
