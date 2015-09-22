@@ -1,1 +1,1 @@
-You should treat your API Key like a username and password. Anyone with your API key has full access to your account.
+Johnathan Martin 2015
