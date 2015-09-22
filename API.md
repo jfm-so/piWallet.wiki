@@ -78,3 +78,37 @@
 
  * **Code:** 002 Format <br />
     **Content:** `{ error : "Recipient address is invalid" }`
+
+**New**
+----
+  Generate a new address
+
+* **URL**
+
+  /api/new/:apikey/
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   `apikey=[integer]`
+   
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+`
+{
+  "address": "1EpoYVs32ojtgENUsDr3fwGm8QLch8ux1b"
+}
+`
+ 
+* **Error Response:**
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "API Key invalid" }`
