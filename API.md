@@ -112,3 +112,5 @@
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "API Key invalid" }`
+
+`Your API key should be treated like your username & password. Anyone with your API key has full access to your account`
