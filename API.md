@@ -6,7 +6,7 @@ Your API key is the same as your Google Authenticator Secret. You must enable Tw
 
 * **URL**
 
-  /api/account/account.php?key=`key`
+  /api.php?key=`key`
 
 * **Method:**
 
