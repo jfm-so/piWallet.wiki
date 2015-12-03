@@ -1,10 +1,12 @@
 **Account**
 ----
   Returns json data for user's account.
+<p>
+Your API key is the same as your Google Authenticator Secret. You must enable Two Factor Authentication to use API.
 
 * **URL**
 
-  /api/account/account.php?key=
+  /api/account/account.php?key=`key`
 
 * **Method:**
 
