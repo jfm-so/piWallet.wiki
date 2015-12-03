@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /api/account/:apikey/
+  /api/account/account.php?key=
 
 * **Method:**
 
