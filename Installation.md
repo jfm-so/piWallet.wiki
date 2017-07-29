@@ -64,6 +64,32 @@ $rpc_pass = "Cp68nBkCAADKkskaKSskaDKdmSYLtLJ";
 ```
 Replace the RPC Port, RPC Username & RPC Password with the ones you provided in Step 2
 
+```
+$fullname = "Bitcoin"; //Website Title (Do Not include 'wallet')
+$short = "BTC"; //Coin Short (BTC)
+```
+Replace the infromation with the information about the coin you will be using this wallet for.
+
+```
+$blockchain_url = "http://blockchain.info/tx/"; //Blockchain Url
+```
+Replace the blockchain URL with the transaction blockchain for your coin. Please include the trailing slash. piWallet will automatically append the transaction id # to the end of the url.
+
+
+```
+$support = "support@yourwebsite.com"; //Your support eMail
+```
+Enter your email that you wish for users to contact you.
+
+```
+$donation_address = "13jy6rHB7HMgQBoYxQQXSM7TFTZZ6CDAAZ"; //Donation Address
+```
+
+Replace this with your own address for the same coin you will be hosting, you can change this later after you have your own wallet with piWallet
+
+
+
+
 
 
 
