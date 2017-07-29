@@ -1,3 +1,6 @@
+The API is currently disabled but it is on our very long TODO list to get it up and running again.
+
+
 **Account**
 ----
   Returns json data for user's account.
