@@ -88,8 +88,32 @@ $donation_address = "13jy6rHB7HMgQBoYxQQXSM7TFTZZ6CDAAZ"; //Donation Address
 Replace this with your own address for the same coin you will be hosting, you can change this later after you have your own wallet with piWallet
 
 
+```
+$reserve = "0";
+```
+The reserve prevents the user from spending more than they have, the reserve should not be set to anything higher than to cover the fee of the daemon.
 
+7) Login to piWallet
+Visit your hostname in a web browser and login using the following credentials
+```
+username = piWallet
+password = changeme
+```
 
+If you are greeted with a white screen, please go directly to the debugging section at the bottom of this guide. Otherwise, IMMEDIETLY change the password associated with this account to something more secure. We also recommend downloading the Google Authenticator app to a smart phone and enabling Two-Factor Authentication inside piWallet.
+
+Please test that piWallet is working by attempting to generate a new address.
+
+If you are able to see your new address, that means everything is likely up and running. Congratulations!
+
+## Debugging
+
+If you are greeted with a white screen, more commonly known as the White Screen of Death, this means there is one of the following issues. 
+
+1) The Daemon is not setup, the credentials are invalid, the daemon is not fully synced
+2) MySQL is not completely setup or the credentials are invalid.
+
+For more information please enable error debugging by uncommenting the first three lines (not including <?php) and reloading the page. If you are not able to continue, you may paste this error message and open an issue.
 
 
 
