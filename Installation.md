@@ -37,7 +37,7 @@ I recommend copying the code located in https://github.com/johnathanmartin/piWal
 mysql -u root -p
 create database wallet;
 use wallet;
-*COPY AND PASTE THE DATA FROM THE users.sql FILE
+*COPY AND PASTE THE DATA FROM THE users.sql FILE*
 exit;
 ```
 
@@ -45,6 +45,25 @@ exit;
 ```
 sudo nano /var/www/html/common.php
 ```
+There are quite a few lines we have to change here. 
+
+```
+$server_url = "/";  // ENTER WEBSITE URL ALONG WITH A TRAILING SLASH
+```
+The Server URL needs to be replaced with the full domain of the piWallet instance. The domain must point to the IP address of the server.
+
+```
+$db_pass = "password";
+```
+Replace password with your mySQL root password you setup in Step 3
+
+```
+$rpc_port = "8332";
+$rpc_user = "bitcoinrpc";
+$rpc_pass = "Cp68nBkCAADKkskaKSskaDKdmSYLtLJ";
+```
+Replace the RPC Port, RPC Username & RPC Password with the ones you provided in Step 2
+
 
 
 
