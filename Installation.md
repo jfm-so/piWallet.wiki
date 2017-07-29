@@ -6,9 +6,9 @@ Let's get Started -
 
 1) Obtain Root Access to a Linux Server. Ubuntu 14.04 Works the Best
 
-2) Install/Compile your chosen coin daemon, create the coin configuration file. If the coin is a staking coin, please add 
-`
-accounts=1
+2) Install/Compile your chosen coin daemon, create the coin configuration file, note the rpcusername, rpcport and rpcpassword for later use. If the coin is a POS coin, please add 
 
-staking=0`
+    accounts=1
+    staking=0
+
 to the coin config file. 
