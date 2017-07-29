@@ -31,9 +31,20 @@ sudo git clone https://github.com/johnathanmartin/piWallet/
 sudo mv piWallet/* /var/www/html/
 ```
 
-5) Edit the config file using an editor of your choice, I prefer VIM but will use nano for this tutorial. 
+5) Setup mySQL Database
+I recommend copying the code located in https://github.com/johnathanmartin/piWallet/blob/master/users.sql and pasting it into the mySQL shell by using the commands below.
+```
+mysql -u root -p
+create database wallet;
+use wallet;
+*COPY AND PASTE THE DATA FROM THE users.sql FILE
+exit;
+```
+
+6) Edit the config file using an editor of your choice, I prefer VIM but will use nano for this tutorial. 
 ```
 sudo nano /var/www/html/common.php
 ```
+
 
 
