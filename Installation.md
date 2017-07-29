@@ -8,7 +8,7 @@ Let's get Started -
 
 2) Install/Compile your chosen coin daemon, create the coin configuration file, note the rpcusername, rpcport and rpcpassword for later use. If the coin is a POS coin, please add 
 
-    accounts=1
-    staking=0
+     accounts=1
+     staking=0
 
 to the coin config file. 
