@@ -8,7 +8,7 @@ Let's get Started -
 
 ## 2) Install/Compile your chosen coin daemon, create the coin configuration file, note the rpcusername, rpcport and rpcpassword for later use. If the coin is a POS coin, please add 
 ``` 
-accounts=1
+enableaccounts=1
 staking=0
 ```
 to the coin config file. 
@@ -18,8 +18,7 @@ to the coin config file.
 sudo apt-get update
 sudo apt-get install git
 sudo apt-get install apache2
-sudo apt-get install php5 php5-*
-sudo a2enmod php*
+sudo apt-get install php5 php5-mysql php5-gd
 sudo apt-get install mysql-server
 ```
 Please make a note of the mySQL Root password you just set.
